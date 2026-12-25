@@ -14,7 +14,7 @@ Open to full-time roles in IT support, technical support, security operations, a
 
 NSF-funded research at Cal State San Bernardino on how AI is changing cybersecurity work.
 
-- Built the pipeline that reads articles, papers, and videos and links them to the 1,350 tasks in the Department of Defense cyber workforce framework, using Python, Google Gemini, and PostgreSQL.
+- Built the pipeline that reads articles, papers, and videos and matches them to tasks in the Department of Defense cyber workforce framework, using Python, Google Gemini, and PostgreSQL.
 - Built the public website and its AI career assistant.
 - Moved the project from Railway and Vercel to a Linux server I manage.
 
@@ -22,7 +22,7 @@ NSF-funded research at Cal State San Bernardino on how AI is changing cybersecur
 
 ### Capstone: a small company network
 
-A four-person team project in the university's cyber lab. We built the network and website of a fictional security company and hardened it for a planned red-team exercise. I was responsible for three machines:
+A four-person team project in the university's cyber lab. We built the network and website of a fictional security company and prepared it for a red-team exercise. I was responsible for three machines:
 
 - **Database server:** Red Hat Enterprise Linux and MariaDB, with the database port open only to the web server and a limited-rights account for the website.
 - **Web server:** Windows Server 2025 running a Python (Flask) website.
